@@ -836,6 +836,10 @@ h1 span {
     line-height: 1.7;
 }
 
+#committee .organization-group > .people-list + p.section-label {
+    margin-top: 2rem;
+}
+
 
 /* Alternate backgrounds */
 
